@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>专属视频</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{background:#111;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;}
+        h2{color:#fff;margin-bottom:30px;font-weight:normal;}
+        video{width:100%;max-width:800px;border-radius:8px;}
+    </style>
+</head>
+<body>
+    <h2>视频在线播放</h2>
+    <video controls preload="auto">
+        <source src="video.mp4" type="video/mp4">
+        浏览器不支持播放
+    </video>
+</body>
+</html>
